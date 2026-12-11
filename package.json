@@ -1,0 +1,51 @@
+{
+  "name": "brighter-mcp",
+  "version": "0.0.0",
+  "description": "Lets Claude Code control your Dia browser: tabs, spaces, clicking and reading pages. Not affiliated with Anthropic or The Browser Company.",
+  "keywords": [
+    "mcp",
+    "dia",
+    "browser",
+    "claude-code",
+    "applescript"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jaredrojas08/brighter.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jaredrojas08/brighter/issues"
+  },
+  "homepage": "https://github.com/jaredrojas08/brighter#readme",
+  "type": "module",
+  "bin": {
+    "brighter-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check .",
+    "format": "biome check --write .",
+    "test": "vitest run --passWithNoTests"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.5.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.10",
+    "@types/node": "22.20.8",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  },
+  "allowScripts": {
+    "fsevents": false
+  }
+}

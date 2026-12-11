@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
+tone_instructions: "Comment only on bugs, security holes, data loss, and accessibility. Skip style, naming, and formatting; Biome handles those. Be brief."
+reviews:
+  profile: quiet
+  high_level_summary: true
+  high_level_summary_in_walkthrough: true
+  review_status: false
+  sequence_diagrams: false
+  related_issues: false
+  related_prs: false
+  suggested_labels: false
+  suggested_reviewers: false
+  estimate_code_review_effort: false
